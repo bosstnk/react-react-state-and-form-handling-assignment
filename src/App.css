@@ -157,3 +157,13 @@ button {
   outline: none;
   border: 5px solid var(--secondary-color);
 }
+
+.errorText {
+  display: inline;
+  background-color: var(--secondary-color);
+  border-radius: 10px;
+  padding: 10px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
